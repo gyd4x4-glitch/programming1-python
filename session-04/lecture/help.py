@@ -1,3 +1,3 @@
-help(list.remove)
+help(str.upper)
 
 # Or try it in interactive mode...

@@ -1,19 +1,14 @@
-guide_sightings = ['kingfisher', 'fish eagle', 'ibis']
+hospital_records = ['Amos', 'Betty', 'Charles']
+field_notes = hospital_records[:]
 
-# Copy by using slicing
-my_sightings = guide_sightings[:]
+# Add a new admission to the hospital's official log
+hospital_records.append('Diana')
 
-# This DOES NOT make a copy; it creates a second name for the same list
-# my_sightings = guide_sightings (uncomment to test)
+# Add a follow-up case to the doctor's own field notes
+field_notes.append('Edward')
 
-# Add a unique sighting to the guide's list
-guide_sightings.append('shoebill')
+print("The hospital's updated log (includes Diana):")
+print(hospital_records)
 
-# Add a unique sighting to our own list
-my_sightings.append('pelican')
-
-print("The guide's updated sightings (includes shoebill):")
-print(guide_sightings)
-
-print("\nMy personal updated sightings (includes pelican):")
-print(my_sightings)
+print("\nThe doctor's updated field notes (includes Edward):")
+print(field_notes)
