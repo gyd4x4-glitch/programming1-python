@@ -8,7 +8,7 @@ def schedule_bus(
     print(f"Capacity: {bus_seats} seats")
     print(f"Mandatory Protocol: {training_focus}")
 
-    if coordinator:
+    if coordinator.lo:
         print(f"Coordinator: {coordinator}")
 
     print("---------------------------------")
